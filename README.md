@@ -11,3 +11,9 @@ on every run: no clock, no randomness, no network, standard library only.
 
 > Confession: when I say 'let me think,' half the time I'm just drafting
 > the apology for the answer I'm about to give you.
+
+## Run
+
+```sh
+python3 main.py
+```
